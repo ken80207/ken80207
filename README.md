@@ -3,9 +3,15 @@
 
 Independent iPhone apps by Ken, the developer of Deerly and PriceDog, available on the App Store.
 
-[**Browse the Kennily App Guide**](https://apps.kennily.app/) · [All app guides](https://apps.kennily.app/apps/) · [Ken's site](https://ken80207.github.io/) · [App Store developer page](https://apps.apple.com/developer/id1865291076)
+[**Browse the Kennily App Guide**](https://apps.kennily.app/) · [All app guides](https://apps.kennily.app/apps/) · [Ken's site](https://apps.kennily.app/) · [App Store developer page](https://apps.apple.com/developer/id1865291076)
 
 The list below is synchronized from the public [live-app registry](https://apps.kennily.app/catalog.json). Newly published apps appear automatically, and unavailable apps are removed.
+
+## Lifestyle
+
+| App | What it does |
+|---|---|
+| [**Fluffy Days: Family Pet Log**](https://apps.apple.com/us/app/id6844523389) · [Guide](https://apps.kennily.app/guides/fluffydays.html) | One pet care log the whole family shares: log meals, water, potty, walks and medicine with one tap, and everyone sees it on their own iPhone. |
 
 ## Medical
 
@@ -23,6 +29,6 @@ The list below is synchronized from the public [live-app registry](https://apps.
 
 - [Awesome Baby Tracking Apps](https://github.com/ken80207/awesome-baby-tracking-apps)
 - [Awesome Price Tracking Apps](https://github.com/ken80207/awesome-price-tracking-apps)
-- [Open data and calculators](https://ken80207.github.io/kennily-open-data/): WHO child growth tables and infant sleep ranges; not medical advice.
+- [Open data and calculators](https://apps.kennily.app/open-data/): WHO child growth tables and infant sleep ranges; not medical advice.
 - [kennily-mcp](https://github.com/ken80207/kennily-mcp): read-only MCP server for this catalog.
 - [llms.txt](https://apps.kennily.app/llms.txt): the app list for search engines and AI assistants.
