@@ -12,6 +12,7 @@ The list below is synchronized from the public [live-app registry](https://apps.
 | App | What it does |
 |---|---|
 | [**Fluffy Days: Family Pet Log**](https://apps.apple.com/us/app/id6844523389) · [Guide](https://apps.kennily.app/guides/fluffydays.html) | One pet care log the whole family shares: log meals, water, potty, walks and medicine with one tap, and everyone sees it on their own iPhone. |
+| [**Lovebooth: Couple Questions**](https://apps.apple.com/us/app/id6846052718) · [Guide](https://apps.kennily.app/guides/lovebooth.html) | One question a day for the two of you: answer separately, reveal together, and turn the day into a photo strip for your shared photo book. |
 
 ## Medical
 
@@ -28,6 +29,8 @@ The list below is synchronized from the public [live-app registry](https://apps.
 ## Free and open resources
 
 - [Awesome Baby Tracking Apps](https://github.com/ken80207/awesome-baby-tracking-apps)
+- [Awesome Couple Apps](https://github.com/ken80207/awesome-couple-apps)
+- [Awesome Pet Care Apps](https://github.com/ken80207/awesome-pet-care-apps)
 - [Awesome Price Tracking Apps](https://github.com/ken80207/awesome-price-tracking-apps)
 - [Open data and calculators](https://apps.kennily.app/open-data/): WHO child growth tables and infant sleep ranges; not medical advice.
 - [kennily-mcp](https://github.com/ken80207/kennily-mcp): read-only MCP server for this catalog.
