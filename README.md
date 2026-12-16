@@ -20,11 +20,29 @@ The list below is synchronized from the public [live-app registry](https://apps.
 |---|---|
 | [**Deerly – Baby Tracker & Log**](https://apps.apple.com/us/app/id6802015210) · [Guide](https://apps.kennily.app/guides/deerly.html) · [Google Play](https://play.google.com/store/apps/details?id=com.kennily.deerly.app&referrer=utm_source%3Dprofile%26utm_medium%3Dsite%26utm_campaign%3Dxp_profile_readme_en_202612) | Log feeds, sleep and diapers with one hand or by voice, and the whole family sees each entry within seconds. |
 
+## Photo & Video
+
+| App | What it does |
+|---|---|
+| [**Daylog: Travel Video Diary**](https://apps.apple.com/cn/app/id6788821606) · [Guide](https://apps.kennily.app/guides/daylog.html) | Shoot a few seconds a day, shoot the same trip with friends, and the trip plays back as one film without editing. |
+
+## Productivity
+
+| App | What it does |
+|---|---|
+| [**Anyfree: Shared Calendar**](https://apps.apple.com/us/app/id6846340256) · [Guide](https://apps.kennily.app/guides/anyfree.html) | A calendar a few people share, where everyone has their own color, so one look at the month shows who has plans and which days everyone is free. |
+
 ## Shopping
 
 | App | What it does |
 |---|---|
 | [**PriceDog**](https://apps.apple.com/tw/app/id6757205395) · [Guide](https://apps.kennily.app/guides/pricedog.html) · [Google Play](https://play.google.com/store/apps/details?id=com.kennily.pricedog&referrer=utm_source%3Dprofile%26utm_medium%3Dsite%26utm_campaign%3Dxp_profile_readme_en_202612) | Track UNIQLO and GU Taiwan prices and get notified when the items you follow go on sale. |
+
+## Utilities
+
+| App | What it does |
+|---|---|
+| [**Locklet: Offline Passwords**](https://apps.apple.com/us/app/id6844807900) · [Guide](https://apps.kennily.app/guides/passcard.html) | Private card-style vault |
 
 ## Free and open resources
 
