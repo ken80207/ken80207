@@ -13,6 +13,7 @@ The list below is synchronized from the public [live-app registry](https://apps.
 |---|---|
 | [**Fluffy Days: Family Pet Log**](https://apps.apple.com/us/app/id6844523389) · [Guide](https://apps.kennily.app/guides/fluffydays.html) | One pet care log the whole family shares: log meals, water, potty, walks and medicine with one tap, and everyone sees it on their own iPhone. |
 | [**Lovebooth: Couple Questions**](https://apps.apple.com/us/app/id6846052718) · [Guide](https://apps.kennily.app/guides/lovebooth.html) | One question a day for the two of you: answer separately, reveal together, and turn the day into a photo strip for your shared photo book. |
+| [**Nestmates: Family Chores**](https://apps.apple.com/us/app/id6845091708) · [Guide](https://apps.kennily.app/guides/nestmates.html) | A chore list the whole family shares: see today's chores, who is doing each one and what is already done, without asking in the group chat. |
 
 ## Medical
 
@@ -24,7 +25,7 @@ The list below is synchronized from the public [live-app registry](https://apps.
 
 | App | What it does |
 |---|---|
-| [**Daylog: Travel Video Diary**](https://apps.apple.com/cn/app/id6788821606) · [Guide](https://apps.kennily.app/guides/daylog.html) | Shoot a few seconds a day, shoot the same trip with friends, and the trip plays back as one film without editing. |
+| [**Daylog: Travel Video Diary**](https://apps.apple.com/us/app/id6788821606) · [Guide](https://apps.kennily.app/guides/daylog.html) | Shoot a few seconds a day, shoot the same trip with friends, and the trip plays back as one film without editing. |
 
 ## Productivity
 
