@@ -7,6 +7,12 @@ Independent iPhone apps by Ken, the developer of Deerly and PriceDog, available 
 
 The list below is synchronized from the public [live-app registry](https://apps.kennily.app/catalog.json). Newly published apps appear automatically, and unavailable apps are removed.
 
+## Education
+
+| App | What it does |
+|---|---|
+| [**Hush Island: Quiet Time Game**](https://apps.apple.com/us/app/id6848966134) · [Guide](https://apps.kennily.app/guides/quietzoo.html) | Animals come when it's calm |
+
 ## Lifestyle
 
 | App | What it does |
@@ -14,6 +20,7 @@ The list below is synchronized from the public [live-app registry](https://apps.
 | [**Fluffy Days: Family Pet Log**](https://apps.apple.com/us/app/id6844523389) · [Guide](https://apps.kennily.app/guides/fluffydays.html) | One pet care log the whole family shares: log meals, water, potty, walks and medicine with one tap, and everyone sees it on their own iPhone. |
 | [**Lovebooth: Couple Questions**](https://apps.apple.com/us/app/id6846052718) · [Guide](https://apps.kennily.app/guides/lovebooth.html) | One question a day for the two of you: answer separately, reveal together, and turn the day into a photo strip for your shared photo book. |
 | [**Nestmates: Family Chores**](https://apps.apple.com/us/app/id6845091708) · [Guide](https://apps.kennily.app/guides/nestmates.html) | A chore list the whole family shares: see today's chores, who is doing each one and what is already done, without asking in the group chat. |
+| [**Gardiary: Sticker Diary**](https://apps.apple.com/us/app/id6848624668) · [Guide](https://apps.kennily.app/guides/gardiary.html) | Photo journal you can share |
 
 ## Medical
 
@@ -37,7 +44,7 @@ The list below is synchronized from the public [live-app registry](https://apps.
 
 | App | What it does |
 |---|---|
-| [**PriceDog**](https://apps.apple.com/tw/app/id6757205395) · [Guide](https://apps.kennily.app/guides/pricedog.html) · [Google Play](https://play.google.com/store/apps/details?id=com.kennily.pricedog&referrer=utm_source%3Dprofile%26utm_medium%3Dsite%26utm_campaign%3Dxp_profile_readme_en_202612) | Track UNIQLO and GU Taiwan prices and get notified when the items you follow go on sale. |
+| [**PriceDog**](https://apps.apple.com/jp/app/id6757205395) · [Guide](https://apps.kennily.app/guides/pricedog.html) · [Google Play](https://play.google.com/store/apps/details?id=com.kennily.pricedog&referrer=utm_source%3Dprofile%26utm_medium%3Dsite%26utm_campaign%3Dxp_profile_readme_en_202612) | Track UNIQLO and GU Taiwan prices and get notified when the items you follow go on sale. |
 
 ## Utilities
 
