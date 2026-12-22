@@ -12,6 +12,7 @@ The list below is synchronized from the public [live-app registry](https://apps.
 | App | What it does |
 |---|---|
 | [**Hush Island: Quiet Time Game**](https://apps.apple.com/us/app/id6848966134) · [Guide](https://apps.kennily.app/guides/quietzoo.html) | Animals come when it's calm |
+| [**Bunko: Flashcards & SRS**](https://apps.apple.com/kr/app/id6849520620) · [Guide](https://apps.kennily.app/guides/bunko.html) | Spaced Repetition, Cloze, JLPT |
 
 ## Lifestyle
 
