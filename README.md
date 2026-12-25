@@ -22,6 +22,7 @@ The list below is synchronized from the public [live-app registry](https://apps.
 | [**Lovebooth: Couple Questions**](https://apps.apple.com/us/app/id6846052718) · [Guide](https://apps.kennily.app/guides/lovebooth.html) | One question a day for the two of you: answer separately, reveal together, and turn the day into a photo strip for your shared photo book. |
 | [**Nestmates: Family Chores**](https://apps.apple.com/us/app/id6845091708) · [Guide](https://apps.kennily.app/guides/nestmates.html) | A chore list the whole family shares: see today's chores, who is doing each one and what is already done, without asking in the group chat. |
 | [**Gardiary: Sticker Diary**](https://apps.apple.com/us/app/id6848624668) · [Guide](https://apps.kennily.app/guides/gardiary.html) | Photo journal you can share |
+| [**Hangie: Family Closet Planner**](https://apps.apple.com/us/app/id6850291389) · [Guide](https://apps.kennily.app/guides/closetfam.html) | Outfits for mom, dad and kids |
 
 ## Medical
 
