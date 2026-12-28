@@ -42,6 +42,7 @@ The list below is synchronized from the public [live-app registry](https://apps.
 | App | What it does |
 |---|---|
 | [**Anyfree: Shared Calendar**](https://apps.apple.com/us/app/id6846340256) · [Guide](https://apps.kennily.app/guides/anyfree.html) | A calendar a few people share, where everyone has their own color, so one look at the month shows who has plans and which days everyone is free. |
+| [**Scribbun Transcription**](https://apps.apple.com/us/app/id6851720582) · [Guide](https://apps.kennily.app/guides/scribbun.html) | Audio to text: English/Chinese |
 
 ## Shopping
 
