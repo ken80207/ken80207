@@ -14,6 +14,12 @@ The list below is synchronized from the public [live-app registry](https://apps.
 | [**Hush Island: Quiet Time Game**](https://apps.apple.com/us/app/id6848966134) · [Guide](https://apps.kennily.app/guides/quietzoo.html) | Animals come when it's calm |
 | [**Bunko: Flashcards & SRS**](https://apps.apple.com/us/app/id6849520620) · [Guide](https://apps.kennily.app/guides/bunko.html) | Spaced Repetition, Cloze, JLPT |
 
+## Health & Fitness
+
+| App | What it does |
+|---|---|
+| [**Toothlet: Aligner Tracker**](https://apps.apple.com/us/app/id6852437117) · [Guide](https://apps.kennily.app/guides/toothlet.html) | Retainer & wear time timer |
+
 ## Lifestyle
 
 | App | What it does |
