@@ -13,6 +13,8 @@ The list below is synchronized from the public [live-app registry](https://apps.
 |---|---|
 | [**Hush Island: Quiet Time Game**](https://apps.apple.com/us/app/id6848966134) · [Guide](https://apps.kennily.app/guides/quietzoo.html) | Animals come when it's calm |
 | [**Bunko: Flashcards & SRS**](https://apps.apple.com/us/app/id6849520620) · [Guide](https://apps.kennily.app/guides/bunko.html) | Spaced Repetition, Cloze, JLPT |
+| [**Hoppy Numbers: Counting Game**](https://apps.apple.com/us/app/id6852232087) · [Guide](https://apps.kennily.app/guides/hoppynumbers.html) | Preschool math board for kids |
+| [**Tenpals: Kindergarten Math**](https://apps.apple.com/us/app/id6852163407) · [Guide](https://apps.kennily.app/guides/tenpals.html) | Addition and subtraction |
 
 ## Health & Fitness
 
@@ -27,8 +29,9 @@ The list below is synchronized from the public [live-app registry](https://apps.
 | [**Fluffy Days: Family Pet Log**](https://apps.apple.com/us/app/id6844523389) · [Guide](https://apps.kennily.app/guides/fluffydays.html) | One pet care log the whole family shares: log meals, water, potty, walks and medicine with one tap, and everyone sees it on their own iPhone. |
 | [**Lovebooth: Couple Questions**](https://apps.apple.com/us/app/id6846052718) · [Guide](https://apps.kennily.app/guides/lovebooth.html) | One question a day for the two of you: answer separately, reveal together, and turn the day into a photo strip for your shared photo book. |
 | [**Nestmates: Family Chores**](https://apps.apple.com/us/app/id6845091708) · [Guide](https://apps.kennily.app/guides/nestmates.html) | A chore list the whole family shares: see today's chores, who is doing each one and what is already done, without asking in the group chat. |
-| [**Gardiary: Sticker Diary**](https://apps.apple.com/us/app/id6848624668) · [Guide](https://apps.kennily.app/guides/gardiary.html) | Photo journal you can share |
+| [**Gardiary: Sticker Diary**](https://apps.apple.com/us/app/id6848624668) · [Guide](https://apps.kennily.app/guides/gardiary.html) | Cute photo journal to share |
 | [**Hangie: Family Closet Planner**](https://apps.apple.com/us/app/id6850291389) · [Guide](https://apps.kennily.app/guides/closetfam.html) | Outfits for mom, dad and kids |
+| [**Kidnights: Custody Tracker**](https://apps.apple.com/us/app/id6851516927) · [Guide](https://apps.kennily.app/guides/kidnights.html) | Co-parenting calendar & log |
 | [**Smudgie: Kids Art Keeper**](https://apps.apple.com/us/app/id6851459054) · [Guide](https://apps.kennily.app/guides/smudgie.html) | Framed drawing gallery |
 
 ## Medical
@@ -42,6 +45,8 @@ The list below is synchronized from the public [live-app registry](https://apps.
 | App | What it does |
 |---|---|
 | [**Daylog: Travel Video Diary**](https://apps.apple.com/us/app/id6788821606) · [Guide](https://apps.kennily.app/guides/daylog.html) | Shoot a few seconds a day, shoot the same trip with friends, and the trip plays back as one film without editing. |
+| [**Monthling: Baby Month Photos**](https://apps.apple.com/us/app/id6852820260) · [Guide](https://apps.kennily.app/guides/monthling.html) | Milestone & pregnancy pics |
+| [**Posling: Pose Camera**](https://apps.apple.com/us/app/id6852860253) · [Guide](https://apps.kennily.app/guides/posling.html) | Aesthetic poses, line by line |
 
 ## Productivity
 
@@ -49,6 +54,7 @@ The list below is synchronized from the public [live-app registry](https://apps.
 |---|---|
 | [**Anyfree: Shared Calendar**](https://apps.apple.com/us/app/id6846340256) · [Guide](https://apps.kennily.app/guides/anyfree.html) | A calendar a few people share, where everyone has their own color, so one look at the month shows who has plans and which days everyone is free. |
 | [**Scribbun Transcription**](https://apps.apple.com/us/app/id6851720582) · [Guide](https://apps.kennily.app/guides/scribbun.html) | Audio to text: English/Chinese |
+| [**Sittle: Focus Pet**](https://apps.apple.com/us/app/id6852292793) · [Guide](https://apps.kennily.app/guides/sittle.html) | Cute study timer with animals |
 
 ## Shopping
 
@@ -60,7 +66,7 @@ The list below is synchronized from the public [live-app registry](https://apps.
 
 | App | What it does |
 |---|---|
-| [**Locklet: Offline Passwords**](https://apps.apple.com/us/app/id6844807900) · [Guide](https://apps.kennily.app/guides/passcard.html) | Private card-style vault |
+| [**Locklet: Offline Password Book**](https://apps.apple.com/us/app/id6844807900) · [Guide](https://apps.kennily.app/guides/passcard.html) | Private card-style vault |
 
 ## Free and open resources
 
