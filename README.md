@@ -33,12 +33,13 @@ The list below is synchronized from the public [live-app registry](https://apps.
 | [**Hangie: Family Closet Planner**](https://apps.apple.com/us/app/id6850291389) · [Guide](https://apps.kennily.app/guides/closetfam.html) | Outfits for mom, dad and kids |
 | [**Kidnights: Custody Tracker**](https://apps.apple.com/us/app/id6851516927) · [Guide](https://apps.kennily.app/guides/kidnights.html) | Co-parenting calendar & log |
 | [**Smudgie: Kids Art Keeper**](https://apps.apple.com/us/app/id6851459054) · [Guide](https://apps.kennily.app/guides/smudgie.html) | Framed drawing gallery |
+| [**Nuzzlet: Pet Memorial Corner**](https://apps.apple.com/us/app/id6854067149) · [Guide](https://apps.kennily.app/guides/nuzzlet.html) | Rainbow Bridge photo keepsake |
 
 ## Medical
 
 | App | What it does |
 |---|---|
-| [**Deerly – Baby Tracker & Log**](https://apps.apple.com/us/app/id6802015210) · [Guide](https://apps.kennily.app/guides/deerly.html) · [Google Play](https://play.google.com/store/apps/details?id=com.kennily.deerly.app&referrer=utm_source%3Dprofile%26utm_medium%3Dsite%26utm_campaign%3Dxp_profile_readme_en_202612) | Log feeds, sleep and diapers with one hand or by voice, and the whole family sees each entry within seconds. |
+| [**Deerly – Baby Tracker & Log**](https://apps.apple.com/us/app/id6802015210) · [Guide](https://apps.kennily.app/guides/deerly.html) · [Google Play](https://play.google.com/store/apps/details?id=com.kennily.deerly.app&referrer=utm_source%3Dprofile%26utm_medium%3Dsite%26utm_campaign%3Dxp_profile_readme_en_202701) | Log feeds, sleep and diapers with one hand or by voice, and the whole family sees each entry within seconds. |
 
 ## Photo & Video
 
@@ -60,7 +61,7 @@ The list below is synchronized from the public [live-app registry](https://apps.
 
 | App | What it does |
 |---|---|
-| [**PriceDog**](https://apps.apple.com/jp/app/id6757205395) · [Guide](https://apps.kennily.app/guides/pricedog.html) · [Google Play](https://play.google.com/store/apps/details?id=com.kennily.pricedog&referrer=utm_source%3Dprofile%26utm_medium%3Dsite%26utm_campaign%3Dxp_profile_readme_en_202612) | Track UNIQLO and GU prices in Taiwan, Hong Kong, Japan and Korea, and get notified when the items you follow go on sale. |
+| [**PriceDog**](https://apps.apple.com/jp/app/id6757205395) · [Guide](https://apps.kennily.app/guides/pricedog.html) · [Google Play](https://play.google.com/store/apps/details?id=com.kennily.pricedog&referrer=utm_source%3Dprofile%26utm_medium%3Dsite%26utm_campaign%3Dxp_profile_readme_en_202701) | Track UNIQLO and GU prices in Taiwan, Hong Kong, Japan and Korea, and get notified when the items you follow go on sale. |
 
 ## Utilities
 
